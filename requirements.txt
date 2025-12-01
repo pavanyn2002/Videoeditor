@@ -1,0 +1,6 @@
+PyQt6
+PyOpenGL
+numpy
+Pillow
+ffmpeg-python
+opencv-python-headless
